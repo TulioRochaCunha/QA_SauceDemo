@@ -29,3 +29,18 @@ Serão utilizados exclusivamente dados fictícios disponibilizados para testes, 
 ## 6. Execução dos testes
 
 Os testes serão executados utilizando o Playwright com JavaScript.
+## 7. Testes automatizados desenvolvidos
+
+Foram desenvolvidos três testes automatizados utilizando Playwright:
+
+- Teste positivo: verifica se o login funciona com usuário e senha válidos.
+- Teste negativo: verifica se o sistema bloqueia o acesso com dados incorretos.
+- Validação de dados: verifica se o sistema apresenta uma mensagem quando os campos obrigatórios não são preenchidos.
+
+## 8. Evidências dos testes
+
+Os resultados da execução dos testes foram registrados por meio de um relatório HTML e uma captura de tela, armazenada na pasta evidencias.
+
+## 9. Resultado
+
+Os três testes foram executados com sucesso, apresentando o resultado de 3 testes aprovados.
